@@ -6,3 +6,5 @@ Welcome to the ProyectoABC wiki!
 
 * Elemento A
 * Elemento B
+
+## [Instalacion](Instalacion)
